@@ -55,6 +55,7 @@ describe("summarize", () => {
   it("проверяет ответ модели по тексту встречи", async () => {
     const model = modelAnswering(
       JSON.stringify({
+        language: "русский",
         summary: " Команда договорилась выпустить первую версию в пятницу. ",
         tasks: [{ title: "Подготовить макет", owner: "Аня", due: "пятница", quotes: ["Аня подготовит макет"] }],
       }),
